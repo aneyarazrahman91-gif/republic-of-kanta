@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Republic of Kanta</title>
+  <style>
+:root {
+      --navy: #0f2544;
+      --gold: #f4b925;<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Republic of Kanta — Official Portal</title>
+  <style>
+    :root {
+      --navy: #0f2544;
+      --gold: #f4b925;
+      --emerald: #146c43;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #193b6b 100%);
+      color: #ffffff;
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.4rem;
+    }
+
+    header .motto {
+      font-style: italic;
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 960px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 8px rgba(15, 37, 68, 0.04);
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--gold);
+      display: inline-block;
+    }
+
+    h3 {
+      color: var(--emerald);
+      font-size: 1.25rem;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--muted);
+    }
+
+    /* Overview Grid */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .stat-box {
+      background: var(--bg);
+      padding: 1rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+    }
+
+    .stat-box span {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    /* Flag Showcase */
+    .flag-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    @media (min-width: 700px) {
+      .flag-container {
+        flex-direction: row;
+        align-items: flex-start;
+      }
+    }
+
+    .flag-svg {
+      width: 100%;
+      max-width: 340px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      flex-shrink: 0;
+    }
+
+    .flag-legend {
+      list-style: none;
+    }
+
+    .flag-legend li {
+      margin-bottom: 0.75rem;
+      color: var(--muted);
+    }
+
+    .flag-legend strong {
+      color: var(--text);
+    }
+
+    /* Constitution Styling */
+    .preamble {
+      background: #fefce8;
+      border-left: 4px solid var(--gold);
+      padding: 1.25rem;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+    }
+
+    ol.const-list {
+      padding-left: 1.25rem;
+    }
+
+    ol.const-list li {
+      margin-bottom: 0.9rem;
+      color: var(--muted);
+    }
+
+    ol.const-list li strong {
+      color: var(--navy);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Republic of Kanta</h1>
+    <p class="motto">"By Compass and Conscience"</p>
+    <nav>
+      <a href="#overview">National Overview</a>
+      <a href="#flag">National Flag</a>
+      <a href="#constitution">Constitution</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- National Overview -->
+    <section id="overview">
+      <h2>National Overview</h2>
+      <p>
+        Founded under the visionary leadership of <strong>Hasim Abdul Halim</strong>, the Father of the Nation, the Republic of Kanta is a democratic, maritime island nation built on environmental stewardship, technological innovation, and civic equality. Governed from its historic capital city of <strong>Gour</strong> across three volcanic islands in a temperate ocean basin, Kanta is known for its tidal-powered harbors, bioluminescent bays, and transparent governance.
+      </p>
+
+      <div class="overview-grid">
+        <div class="stat-box">
+          <strong>Official Name</strong>
+          <span>Republic of Kanta</span>
+        </div>
+        <div class="stat-box">
+          <strong>Father of the Nation</strong>
+          <span>Hasim Abdul Halim</span>
+        </div>
+        <div class="stat-box">
+          <strong>Capital City</strong>
+          <span>Gour</span>
+        </div>
+        <div class="stat-box">
+          <strong>Government</strong>
+          <span>Parliamentary Republic</span>
+        </div>
+        <div class="stat-box">
+          <strong>Official Languages</strong>
+          <span>Kantan, English</span>
+        </div>
+        <div class="stat-box">
+          <strong>Currency</strong>
+          <span>Kantan Sol (K$)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- National Flag -->
+    <section id="flag">
+      <h2>Symbolism of the National Flag</h2>
+      <div class="flag-container">
+        <!-- Built-in SVG National Flag -->
+        <svg class="flag-svg" viewBox="0 0 900 600" role="img" aria-label="Flag of the Republic of Kanta">
+          <rect width="900" height="200" y="0" fill="#0f2544"/>
+          <rect width="900" height="200" y="200" fill="#f4b925"/>
+          <rect width="900" height="200" y="400" fill="#146c43"/>
+          <!-- Eight-pointed Compass Rose -->
+          <polygon points="450,225 462,272 503,247 478,288 525,300 478,312 503,353 462,328 450,375 438,328 397,353 422,312 375,300 422,288 397,247 438,272" fill="#0f2544"/>
+        </svg>
+
+        <ul class="flag-legend">
+          <li><strong>Deep Ocean Navy (Top Stripe):</strong> Represents maritime heritage, open trade, and scientific discovery.</li>
+          <li><strong>Sunlit Gold (Middle Stripe):</strong> Signifies transparency in governance, renewable prosperity, and intellectual enlightenment.</li>
+          <li><strong>Emerald Forest Green (Bottom Stripe):</strong> Honors ecological preservation, fertile highlands, and living in harmony with nature.</li>
+          <li><strong>Eight-Pointed Compass Rose:</strong> Symbolizes guidance through the rule of law and equal welcome to all.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Constitution -->
+    <section id="constitution">
+      <h2>Constitution of the Republic of Kanta</h2>
+      
+      <h3>Preamble</h3>
+      <div class="preamble">
+        "We, the people of the Republic of Kanta, guided by the founding ideals of <strong>Hasim Abdul Halim, Father of the Nation</strong>, united across islands and tides from our capital of Gour, establish this Constitution to safeguard human dignity, preserve our natural heritage, ensure transparent justice, and secure liberty and prosperity for present and future generations."
+      </div>
+
+      <h3>Part I: Five Fundamental Rights</h3>
+      <ol class="const-list">
+        <li><strong>Right to Equality and Non-Discrimination.</strong> Every citizen is equal before the law, and the State shall not discriminate against any person on the basis of birth, gender, belief, background, or economic status.</li>
+        <li><strong>Right to Freedom of Thought and Expression.</strong> Every citizen has the right to hold opinions, speak freely, access public information, and assemble peacefully without fear of censorship or reprisal.</li>
+        <li><strong>Right to Life, Liberty, and Digital Privacy.</strong> No person shall be deprived of life, personal liberty, or the security of their home and personal data except according to fair, transparent legal procedures.</li>
+        <li><strong>Right to Clean Environment and Essential Commons.</strong> Every citizen has the fundamental right to clean air, safe drinking water, unpolluted coastlines, and basic healthcare and education.</li>
+        <li><strong>Right to Constitutional Remedies.</strong> Every citizen has the right to petition the Supreme Constitutional Court directly to enforce any of these fundamental rights when violated by the State or any institution.</li>
+      </ol>
+
+      <h3>Part II: Five Fundamental Duties</h3>
+      <ol class="const-list">
+        <li><strong>Duty to Uphold the Constitution and Rule of Law.</strong> Every citizen shall respect the Constitution, abide by democratic laws, and honor the national flag, civic institutions, and the founding legacy of Hasim Abdul Halim.</li>
+        <li><strong>Duty to Protect the Natural Environment.</strong> Every citizen shall actively conserve marine and forest ecosystems, minimize waste, and protect wildlife for future generations.</li>
+        <li><strong>Duty to Promote Harmony and Civic Respect.</strong> Every citizen shall foster mutual respect across all communities, reject prejudice, and resolve disputes through peaceful dialogue.</li>
+        <li><strong>Duty to Contribute to Public Welfare.</strong> Every citizen shall participate honestly in civic life, pay lawful taxes fairly, and assist fellow citizens during natural disasters or emergencies.</li>
+        <li><strong>Duty to Cultivate Knowledge and Critical Inquiry.</strong> Every citizen shall strive for lifelong learning, support scientific temper, and defend truth against deliberate misinformation.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    &copy; Official Government Portal of the Republic of Kanta &bull; Capital: Gour &bull; Honoring Father of the Nation: Hasim Abdul Halim
+  </footer>
+
+</body>
+</html>
+      --emerald: #146c43;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #193b6b 100%);
+      color: #ffffff;
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.4rem;
+    }
+
+    header .motto {
+      font-style: italic;
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 960px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 8px rgba(15, 37, 68, 0.04);
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--gold);
+      display: inline-block;
+    }
+
+    h3 {
+      color: var(--emerald);
+      font-size: 1.25rem;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--muted);
+    }
+
+    /* Overview Grid */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .stat-box {
+      background: var(--bg);
+      padding: 1rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+    }
+
+    .stat-box span {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    /* Flag Showcase */
+    .flag-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    @media (min-width: 700px) {
+      .flag-container {
+        flex-direction: row;
+        align-items: flex-start;
+      }
+    }
+
+    .flag-svg {
+      width: 100%;
+      max-width: 340px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      flex-shrink: 0;
+    }
+
+    .flag-legend {
+      list-style: none;
+    }
+
+    .flag-legend li {
+      margin-bottom: 0.75rem;
+      color: var(--muted);
+    }
+
+    .flag-legend strong {
+      color: var(--text);
+    }
+
+    /* Constitution Styling */
+    .preamble {
+      background: #fefce8;
+      border-left: 4px solid var(--gold);
+      padding: 1.25rem;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+    }
+
+    ol.const-list {
+      padding-left: 1.25rem;
+    }
+
+    ol.const-list li {
+      margin-bottom: 0.9rem;
+      color: var(--muted);
+    }
+
+    ol.const-list li strong {
+      color: var(--navy);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Republic of Kanta</h1>
+    <p class="motto">"By Compass and Conscience"</p>
+    <nav>
+      <a href="#overview">National Overview</a>
+      <a href="#flag">National Flag</a>
+      <a href="#constitution">Constitution</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- National Overview -->
+    <section id="overview">
+      <h2>National Overview</h2>
+      <p>
+        Founded under the visionary leadership of <strong>Hasim Abdul Halim</strong>, the Father of the Nation, the Republic of Kanta is a democratic, maritime island nation built on environmental stewardship, technological innovation, and civic equality. Governed from its historic capital city of <strong>Gour</strong> across three volcanic islands in a temperate ocean basin, Kanta is known for its tidal-powered harbors, bioluminescent bays, and transparent governance.
+      </p>
+
+      <div class="overview-grid">
+        <div class="stat-box">
+          <strong>Official Name</strong>
+          <span>Republic of Kanta</span>
+        </div>
+        <div class="stat-box">
+          <strong>Father of the Nation</strong>
+          <span>Hasim Abdul Halim</span>
+        </div>
+        <div class="stat-box">
+          <strong>Capital City</strong>
+          <span>Gour</span>
+        </div>
+        <div class="stat-box">
+          <strong>Government</strong>
+          <span>Parliamentary Republic</span>
+        </div>
+        <div class="stat-box">
+          <strong>Official Languages</strong>
+          <span>Kantan, English</span>
+        </div>
+        <div class="stat-box">
+          <strong>Currency</strong>
+          <span>Kantan Sol (K$)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- National Flag -->
+    <section id="flag">
+      <h2>Symbolism of the National Flag</h2>
+      <div class="flag-container">
+        <!-- Built-in SVG National Flag -->
+        <svg class="flag-svg" viewBox="0 0 900 600" role="img" aria-label="Flag of the Republic of Kanta">
+          <rect width="900" height="200" y="0" fill="#0f2544"/>
+          <rect width="900" height="200" y="200" fill="#f4b925"/>
+          <rect width="900" height="200" y="400" fill="#146c43"/>
+          <!-- Eight-pointed Compass Rose -->
+          <polygon points="450,225 462,272 503,247 478,288 525,300 478,312 503,353 462,328 450,375 438,328 397,353 422,312 375,300 422,288 397,247 438,272" fill="#0f2544"/>
+        </svg>
+
+        <ul class="flag-legend">
+          <li><strong>Deep Ocean Navy (Top Stripe):</strong> Represents maritime heritage, open trade, and scientific discovery.</li>
+          <li><strong>Sunlit Gold (Middle Stripe):</strong> Signifies transparency in governance, renewable prosperity, and intellectual enlightenment.</li>
+          <li><strong>Emerald Forest Green (Bottom Stripe):</strong> Honors ecological preservation, fertile highlands, and living in harmony with nature.</li>
+          <li><strong>Eight-Pointed Compass Rose:</strong> Symbolizes guidance through the rule of law and equal welcome to all.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Constitution -->
+    <section id="constitution">
+      <h2>Constitution of the Republic of Kanta</h2>
+      
+      <h3>Preamble</h3>
+      <div class="preamble">
+        "We, the people of the Republic of Kanta, guided by the founding ideals of <strong>Hasim Abdul Halim, Father of the Nation</strong>, united across islands and tides from our capital of Gour, establish this Constitution to safeguard human dignity, preserve our natural heritage, ensure transparent justice, and secure liberty and prosperity for present and future generations."
+      </div>
+
+      <h3>Part I: Five Fundamental Rights</h3>
+      <ol class="const-list">
+        <li><strong>Right to Equality and Non-Discrimination.</strong> Every citizen is equal before the law, and the State shall not discriminate against any person on the basis of birth, gender, belief, background, or economic status.</li>
+        <li><strong>Right to Freedom of Thought and Expression.</strong> Every citizen has the right to hold opinions, speak freely, access public information, and assemble peacefully without fear of censorship or reprisal.</li>
+        <li><strong>Right to Life, Liberty, and Digital Privacy.</strong> No person shall be deprived of life, personal liberty, or the security of their home and personal data except according to fair, transparent legal procedures.</li>
+        <li><strong>Right to Clean Environment and Essential Commons.</strong> Every citizen has the fundamental right to clean air, safe drinking water, unpolluted coastlines, and basic healthcare and education.</li>
+        <li><strong>Right to Constitutional Remedies.</strong> Every citizen has the right to petition the Supreme Constitutional Court directly to enforce any of these fundamental rights when violated by the State or any institution.</li>
+      </ol>
+
+      <h3>Part II: Five Fundamental Duties</h3>
+      <ol class="const-list">
+        <li><strong>Duty to Uphold the Constitution and Rule of Law.</strong> Every citizen shall respect the Constitution, abide by democratic laws, and honor the national flag, civic institutions, and the founding legacy of Hasim Abdul Halim.</li>
+        <li><strong>Duty to Protect the Natural Environment.</strong> Every citizen shall actively conserve marine and forest ecosystems, minimize waste, and protect wildlife for future generations.</li>
+        <li><strong>Duty to Promote Harmony and Civic Respect.</strong> Every citizen shall foster mutual respect across all communities, reject prejudice, and resolve disputes through peaceful dialogue.</li>
+        <li><strong>Duty to Contribute to Public Welfare.</strong> Every citizen shall participate honestly in civic life, pay lawful taxes fairly, and assist fellow citizens during natural disasters or emergencies.</li>
+        <li><strong>Duty to Cultivate Knowledge and Critical Inquiry.</strong> Every citizen shall strive for lifelong learning, support scientific temper, and defend truth against deliberate misinformation.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    &copy; Official Government Portal of the Republic of Kanta &bull; Capital: Gour &bull; Honoring Father of the Nation: Hasim Abdul Halim
+  </footer>
+
+</body>
+</html>
